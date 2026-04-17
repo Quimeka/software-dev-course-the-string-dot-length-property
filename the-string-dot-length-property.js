@@ -20,11 +20,16 @@ let stringTwo = "JavaScript";
 let stringThree = "";
 
 // Your task: Assign the length of each string to the corresponding variable
-let lengthOne;   // Length of stringOne
-let lengthTwo;   // Length of stringTwo
-let lengthThree; // Length of stringThree
+let lengthOne = stringOne.length;   // Length of stringOne
+let lengthTwo = stringTwo.length;   // Length of stringTwo
+let lengthThree = stringThree.length; // Length of stringThree
 
 // Your code here
+if (lengthOne === 15 && lengthTwo === 10 && lengthThree === 0) {
+  console.log("The correct lengths were calculated.");
+}else{
+    console.log("The correct lengths were not calculated.");
+}
 
 
 
